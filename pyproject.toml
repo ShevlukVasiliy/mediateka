@@ -1,0 +1,11 @@
+[project]
+name = "mediateka"
+version = "1.0.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "mutagen>=1.47", "pillow>=11", "yandex-music==3.0.0",
+    "pywebview>=5.4", "pyobjc-framework-WebKit>=10", "pyobjc-framework-Security>=10",
+]
+
+[dependency-groups]
+dev = ["pyinstaller>=6.12", "pytest>=8", "playwright>=1.50"]

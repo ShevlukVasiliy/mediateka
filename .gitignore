@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.DS_Store
+
+build.log
+
+# Local settings, credentials and library data
+.env*
+token
+settings.json
+*.sqlite*
+*.db
+*.mp3
+*.m4a
+*.flac
+links.txt
+missing.md

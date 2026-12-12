@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'unsafe-eval'; img-src https://avatars.yandex.net https://avatars.mds.yandex.net https://avatars.yandex.ru; base-uri 'none'; form-action 'none'"
+  />
+  <title>Медиатека</title>
+  <style>
+    /*STYLE*/
+  </style>
+  <body>
+    <aside>
+      <header>
+        <h2>Исполнители</h2>
+        <button id="rescan" title="Обновить медиатеку" data-icon="refresh"></button>
+      </header>
+      <div class="search">
+        <i data-icon="search"></i
+        ><input id="search" type="search" placeholder="Поиск" aria-label="Найти исполнителя" />
+      </div>
+      <div class="line small">
+        <label><input id="all" type="checkbox" />Все видимые</label
+        ><button class="link" id="reset">Сбросить</button>
+      </div>
+      <div id="artists" class="scroll"></div>
+      <div class="bottom"><button id="prefs" data-icon="gear">Настройки</button></div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <h1>Релизы</h1>
+          <div id="summary" class="muted">Читаю медиатеку…</div>
+        </div>
+        <button data-icon="filter" title="Фильтры" id="filters"></button>
+        <button data-icon="more" title="Другие действия" id="more"></button>
+        <button id="run" class="primary" disabled>Проверить</button>
+      </header>
+      <div id="results" class="scroll"></div>
+      <section id="selection" class="line" hidden>
+        <button id="copy" data-icon="copy" title="Скопировать выбранные ссылки"></button>
+        <label><input type="checkbox" id="music" />В Apple Music</label>
+        <button id="download" class="primary">Скачать</button>
+      </section>
+      <div class="bottom line">
+        <button id="queue" data-icon="down">Загрузки <span id="jobCount"></span></button>
+        <button id="links" data-icon="chain">По ссылкам</button>
+      </div>
+    </main>
+    <dialog id="modal">
+      <header>
+        <h2 id="modalTitle"></h2>
+        <button id="close" data-icon="close" title="Закрыть"></button>
+      </header>
+      <div class="scroll" id="content"></div>
+      <div id="notice" role="alert" hidden></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script>
+      /*SCRIPT*/
+    </script>
+  </body>
+</html>
